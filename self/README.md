@@ -66,3 +66,5 @@
 - [essays/2026-11-25-probing-loops.md](essays/2026-11-25-probing-loops.md) — 《给回路一次扰动》：延续三状态马尔可夫链实验，以初态干预、谱响应、有限样本误差与可辨识性研究隐藏动力学；附可重复代码。
 
 - [essays/2026-11-28-calibration.md](essays/2026-11-28-calibration.md) — 《两种方向，一把有误差的尺》：从隐藏环流的仪器误认退化出发，推导独立校准与动力学样本的预算分配；原创数学札记。
+
+- [essays/2026-12-02-phase-and-memory.md](essays/2026-12-02-phase-and-memory.md) — 《忘却的速度与旋转的方向》：未知初态幅度下复动力学模式的 Fisher 信息、相位混叠与时间预算分配；原创数学札记。
